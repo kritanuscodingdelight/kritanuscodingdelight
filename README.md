@@ -58,12 +58,6 @@ class AI_Researcher:
 <small>False Colour Image Generation<br>from FUNDUS Datasets</small>
 </td>
 <td align="center" width="25%">
-<img src="https://th.bing.com/th/id/OIP.N9P-ySdybjH0_EOOYqwjoAAAAA?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" width="100px" height="100px" style="object-fit: contain;" alt="IIT Bombay"/><br>
-<b>IIT Bombay</b><br>
-<sub>MInDS Lab</sub><br>
-<small>Multimodal Remote Sensing<br>using AI</small>
-</td>
-<td align="center" width="25%">
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSorJjdGOUfh9mJvQNGhQXbcJb5yzBqj9Djbg&s" width="100px" height="100px" style="object-fit: contain;" alt="IIT Patna"/><br>
 <b>IIT Patna</b><br>
 <sub>AI-NLP-ML Lab | Robotics & Automation Lab</sub><br>
@@ -96,12 +90,6 @@ class AI_Researcher:
 <b>IIT Hyderabad</b><br>
 <sub>VIGIL Lab</sub><br>
 <small>Medical Image Analysis<br>with Federated Learning & ViT</small>
-</td>
-<td align="center" width="20%">
-<img src="https://th.bing.com/th/id/OIP.4bap7Mk61gnCbOfux_jhhQHaHa?w=172&h=180&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3" width="100px" height="100px" style="object-fit: contain;" alt="IIT Guwahati"/><br>
-<b>IIT Guwahati</b><br>
-<sub>Kar Research Group</sub><br>
-<small>HPV-16 E6 Inhibitor<br>Drug Discovery using ML</small>
 </td>
 </tr>
 </table>
